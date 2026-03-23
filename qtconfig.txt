@@ -1,0 +1,1 @@
+configure.bat -skip qtwebengine,qtsensors,qtconnectivity,qtspeech -opensource -confirm-license -prefix <install-dir> -release -platform win32-msvc -no-schannel -nomake examples -nomake tests -openssl-linked --verbose -- -DOPENSSL_USE_STATIC_LIBS=ON -DOPENSSL_ROOT_DIR=<static-openssl-3.0.x-root-dir> -DCMAKE_SYSTEM_VERSION=6.1 -Wno-dev
